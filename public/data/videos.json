@@ -24253,6 +24253,66 @@
             "platform": "youtube",
             "url": "https://www.youtube.com/watch?v=7E1IOOqo02s",
             "youtubeId": "7E1IOOqo02s"
+        },
+        {
+            "id": "v_auto_fsUQwaKQiQg",
+            "title": "cheeky: これぞパスファインダーの真骨頂!!圧巻のグラップル＆エイムで驚異のリザルトを叩き出すCHEEKY【APEX】",
+            "pro": "cheeky",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=fsUQwaKQiQg",
+            "youtubeId": "fsUQwaKQiQg"
+        },
+        {
+            "id": "v_auto_q-vNInlsoPY",
+            "title": "cheeky: プレデターランク 【Apex Legends】",
+            "pro": "cheeky",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=q-vNInlsoPY",
+            "youtubeId": "q-vNInlsoPY"
+        },
+        {
+            "id": "v_auto_hyPRJF_pRCs",
+            "title": "1tappy: 【APEX】配信！らんくランクRANK【エーペックスレジェンズ】",
+            "pro": "1tappy",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=hyPRJF_pRCs",
+            "youtubeId": "hyPRJF_pRCs"
+        },
+        {
+            "id": "v_auto__HHDiiTQCYQ",
+            "title": "まいぽり: まいぽり_絶対にあり得ない移動をするプロゲーマーがやばすぎたwww【フォートナイト/Fortnite】",
+            "pro": "まいぽり",
+            "game": "fortnite",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=_HHDiiTQCYQ",
+            "youtubeId": "_HHDiiTQCYQ"
+        },
+        {
+            "id": "v_auto_yJK_zQQdSU0",
+            "title": "Minipiyo: Ungerとの異色デュオで大会出場しました！【FORTNITE/フォートナイト】",
+            "pro": "Minipiyo",
+            "game": "fortnite",
+            "tag": "大会",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=yJK_zQQdSU0",
+            "youtubeId": "yJK_zQQdSU0"
+        },
+        {
+            "id": "v_auto_e4EWzermV9s",
+            "title": "Minipiyo: お宝さがし！",
+            "pro": "Minipiyo",
+            "game": "fortnite",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=e4EWzermV9s",
+            "youtubeId": "e4EWzermV9s"
         }
     ]
 }
