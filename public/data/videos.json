@@ -25593,6 +25593,56 @@
             "platform": "youtube",
             "url": "https://www.youtube.com/watch?v=gZ-v2YHkn3Q",
             "youtubeId": "gZ-v2YHkn3Q"
+        },
+        {
+            "id": "v_auto_oUkdIMnPwtc",
+            "title": "Peace: 【世界スクリム】奇跡の噛み合いで一瞬で壊滅するPeace達【APEX】",
+            "pro": "Peace",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=oUkdIMnPwtc",
+            "youtubeId": "oUkdIMnPwtc"
+        },
+        {
+            "id": "v_auto_HahIu6I0jZ0",
+            "title": "cheeky: 開幕ランク 【Apex Legends】",
+            "pro": "cheeky",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=HahIu6I0jZ0",
+            "youtubeId": "HahIu6I0jZ0"
+        },
+        {
+            "id": "v_auto_GDzB6qwfmWg",
+            "title": "1tappy: 【APEX】配信！開幕ランクいくぞー【エーペックスレジェンズ】",
+            "pro": "1tappy",
+            "game": "apex",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=GDzB6qwfmWg",
+            "youtubeId": "GDzB6qwfmWg"
+        },
+        {
+            "id": "v_auto_vlrVsaPyufs",
+            "title": "Rise (Riddle): 練習【フォートナイト/Fortnite】",
+            "pro": "Rise (Riddle)",
+            "game": "fortnite",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=vlrVsaPyufs",
+            "youtubeId": "vlrVsaPyufs"
+        },
+        {
+            "id": "v_auto_eYDuJ2JaOUE",
+            "title": "Rise (Riddle): naw w.astell【フォートナイト/Fortnite】",
+            "pro": "Rise (Riddle)",
+            "game": "fortnite",
+            "tag": "解説",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=eYDuJ2JaOUE",
+            "youtubeId": "eYDuJ2JaOUE"
         }
     ]
 }
